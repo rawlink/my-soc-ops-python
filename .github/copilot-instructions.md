@@ -24,6 +24,6 @@ Before committing any changes, ensure:
 ## Conventions
 
 - Python 3.13+, type hints on all signatures, snake_case everywhere
-- Ruff: line-length 88, rules `E, F, I, N, W` (see `pyproject.toml`)
+- Ruff: line-length 88, rules `E, F, I, N, W, ANN, ARG` (see `pyproject.toml`)
 - CSS: custom utilities in `app/static/css/app.css` — see `.github/instructions/css-utilities.instructions.md`
 - No external CSS/JS frameworks beyond HTMX
